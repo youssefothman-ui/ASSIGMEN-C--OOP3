@@ -25,6 +25,27 @@
             //-The method call is decided at runtime.
             //- Happens with method overriding using virtual and override methods.
             #endregion
+
+
+            #region Q2
+            //Q2: Sealed Classes and Methods
+
+            //a) What is the purpose of the sealed keyword when applied to a class?
+
+            //- The sealed keyword prevents a class from being inherited by another class.
+            //- It means no child classes can be created from it.
+
+            //b) What is the difference between a sealed class and a sealed method?
+
+            //- Sealed Class: Prevents other classes from inheriting from it.
+            //- Sealed Method: Prevents child classes from overriding that method again.
+
+            //c) Can a sealed method be overridden? Why?
+
+            //-No, a sealed method cannot be overridden again because it prevents further overriding in child classes.
+            //- In C#, a sealed method must be an overridden method using sealed override.
+
+            #endregion
         }
     }
 }
